@@ -1,7 +1,7 @@
 Welcome to the CIT-480-L wiki!
 This is where we will have information about our project.
 * Project overview [this page]
-* [SSH Information]
+* [[SSH Information|SSH]]
 * Network Information
   * Firewall rules
   * Labels
@@ -13,4 +13,4 @@ This is where we will have information about our project.
   * zabbix/stackdriver/prometheus
 
 
-[SSH Information]: ~/SSH.md
+
