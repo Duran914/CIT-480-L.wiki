@@ -70,6 +70,6 @@ ssh host2
 
 
 
-[metadata1]: /images/metadata1.PNG "getting to metadata page"
-[ssh1]: /images/ssh1.PNG "Overview of project wide SSH keys"
-[ssh2]: /images/ssh2.PNG "Add item button and Save"
+[metadata1]: images/metadata1.PNG "getting to metadata page"
+[ssh1]: images/ssh1.PNG "Overview of project wide SSH keys"
+[ssh2]: images/ssh2.PNG "Add item button and Save"
