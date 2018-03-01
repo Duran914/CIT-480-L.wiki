@@ -13,4 +13,4 @@ This is where we will have information about our project.
   * zabbix/stackdriver/prometheus
 
 
-[SSH Information]: /SSH.md
+[SSH Information]: ~/SSH.md
