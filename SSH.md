@@ -65,7 +65,8 @@ ssh host1
 ssh host2
 ```
 
-
+## Links
+[Managing SSH Keys in Metadata - Google Page][link1]
 
 
 
@@ -73,3 +74,5 @@ ssh host2
 [metadata1]: images/metadata1.PNG "getting to metadata page"
 [ssh1]: images/ssh1.PNG "Overview of project wide SSH keys"
 [ssh2]: images/ssh2.PNG "Add item button and Save"
+
+[link1]: https://cloud.google.com/compute/docs/instances/adding-removing-ssh-keys
