@@ -7,7 +7,7 @@ This is where we will have information about our project.
   * Labels
   * Load balancing
 * Database Information
-* [[Monitoring information|Monitoring.md]]
+* [[Monitoring information|Monitoring]]
   * What's being monitored
   * Alerts
   * zabbix/stackdriver/prometheus
