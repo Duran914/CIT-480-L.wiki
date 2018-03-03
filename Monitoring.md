@@ -40,8 +40,12 @@ We have it integrated into Slack. What triggers an alert is entirely up to the u
 
 
 
+<<<<<<< HEAD
 
 [dd_dashboard]: images/DD_Dashboard.PNG
 [dd_integration1]: images/GCP_integration.PNG
+=======
+[dd_dashboard]: images/DD_Dashboard.PNG
+>>>>>>> 950e1e7e960ee58dcad713eccdf4b3cff34cb6bf
 
 [link1]:datadoghq.com
