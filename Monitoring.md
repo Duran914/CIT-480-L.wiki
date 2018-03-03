@@ -11,8 +11,26 @@ fits the bill.
 ![Datadog Dashboard][dd_dashboard]  
 *Dashboard view*
 
-## Integration
-Datadog 
+## GCP Integration
+For GCP Datadog has an integration which you can bring up just by providing the
+service account key JSON file.
+
+1. The first step is to get the key for the service account for the account/project
+you want to monitor with Datadog. Is to go to the __IAM & Admin > Service accounts >
+Hamburger > Create key__
+2. Download the key as a JSON file.
+3. On Datadog go to __Integrations > Google Compute Engine__
+4. From there upload/add the key you just downloaded.
+5. Give it some time.
+6. View prebuilt dashboard by going to __Dashboards > Dashboard List > Google Compute Engine__
+
+## Agent
+An agent can be
+
+## Alerts
+Alerts can be set up to send an alert when a certain condition has/hasn't been met.
+We have it integrated into Slack.
+
 
 
 
