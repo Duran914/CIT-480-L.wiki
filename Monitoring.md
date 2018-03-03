@@ -19,21 +19,29 @@ service account key JSON file.
 you want to monitor with Datadog. Is to go to the __IAM & Admin > Service accounts >
 Hamburger > Create key__
 2. Download the key as a JSON file.
-3. On Datadog go to __Integrations > Google Compute Engine__
-4. From there upload/add the key you just downloaded.
-5. Give it some time.
+3. On Datadog go to __Integrations > Integrations > Google Cloud Platform__
+![GCP Integration Screen][dd_integration1]
+4. Click __Configuration__ tab. And then the Upload Private Key File button.
+5. Give it some time. Eventually it will say you integration is working.
 6. View prebuilt dashboard by going to __Dashboards > Dashboard List > Google Compute Engine__
 
 ## Agent
-An agent can be
+An agent can be installed onto each instance either through a simple bash command or can be
+part of an Ansible deployment.
+  * Command line installation [Also available through __Integrations > Agents > CentOS/Redhat__]
+    ```
+    DD_API_KEY=1270ce598eb634ff80e4009f39821129 bash -c "$(curl -L https://raw.githubusercontent.com/DataDog/datadog-agent/master/cmd/agent/install_script.sh)"
+    ```
 
 ## Alerts
 Alerts can be set up to send an alert when a certain condition has/hasn't been met.
-We have it integrated into Slack.
+We have it integrated into Slack. What triggers an alert is entirely up to the users.
 
 
 
 
-[dd_dashboard]: images/dd_dashboard.PNG
+
+[dd_dashboard]: images/DD_Dashboard.PNG
+[dd_integration1]: images/GCP_integration.PNG
 
 [link1]:datadoghq.com
