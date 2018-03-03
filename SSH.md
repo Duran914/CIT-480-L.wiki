@@ -5,7 +5,7 @@ keys across our environment. This also allows our team to use any SSH applicatio
 they want and not just gcloud.
 
 ## Project Wide Metadata
-The metadata section can be found by clicking the _Console Menu Icon > Compute Engine > Metadata_
+The metadata section can be found by clicking the __Console Menu Icon > Compute Engine > Metadata__
 ![Getting to metadata page][metadata1]
 
 Once on the metadata page, click __SSH Keys__ tab to go to the SSH key section.
@@ -26,7 +26,7 @@ ssh-keygen -t rsa -b 4096 -f ~/.ssh/[KEY_FILENAME] -C [USERNAME]
 cat ~/.ssh/[KEY_FILENAME].pub
 ```
 3. Copy the .pub file contents to your clipboard.
-4. Log into Google Cloud and navigate to _Compute Engine > Metadata > SSH Keys_
+4. Log into Google Cloud and navigate to __Compute Engine > Metadata > SSH Keys__
 5. Click the __Edit__ button then click + Add Item and paste the public key contents into the field. Save your changes.
 ![Add item][ssh2]
 6. SSH into the SSH bastion/jumpbox to verify that it works.
