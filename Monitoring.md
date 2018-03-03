@@ -34,6 +34,6 @@ We have it integrated into Slack.
 
 
 
-[dd_dashboard]: images/dd_dashboard.PNG
+[dd_dashboard]: images/DD_Dashboard.PNG
 
 [link1]:datadoghq.com
