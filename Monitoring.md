@@ -28,6 +28,8 @@ Hamburger > Create key__
 ## Agent
 An agent can be installed onto each instance either through a simple bash command or can be
 part of an Ansible deployment.
+
+### Installation 
   * Command line installation [Also available through __Integrations > Agents > CentOS/Redhat__]
     ```
     DD_API_KEY=1270ce598eb634ff80e4009f39821129 bash -c "$(curl -L https://raw.githubusercontent.com/DataDog/datadog-agent/master/cmd/agent/install_script.sh)"
@@ -36,14 +38,13 @@ part of an Ansible deployment.
 ## Alerts
 Alerts can be set up to send an alert when a certain condition has/hasn't been met.
 We have it integrated into Slack. What triggers an alert is entirely up to the users.
-
+### Setup
 
 
 
 
 [dd_dashboard]: images/DD_Dashboard.PNG
 [dd_integration1]: images/GCP_integration.PNG
-
 [dd_dashboard]: images/DD_Dashboard.PNG
 
 
