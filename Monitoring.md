@@ -28,8 +28,19 @@ An agent can be installed onto each instance either through a simple bash comman
     DD_API_KEY=1270ce598eb634ff80e4009f39821129 bash -c "$(curl -L https://raw.githubusercontent.com/DataDog/datadog-agent/master/cmd/agent/install_script.sh)"
     ```
 
+
 ## Alerts
 Alerts can be set up to send an alert when a certain condition has/hasn't been met. We have it integrated into Slack. What triggers an alert is entirely up to the users.
+
+### Monitors
+Monitors are set up to trigger the alerts. There are many different options or setting that can be monitored. They range from simple host check to more complex things like forcasts and anomalies.
+
+
+
+![Monitor Types][dd_monitors]
+_The Monitor creation menu_
+
+There are many types of monitors you can set up. I will briefly describe what each one does
 ### Setup
 
 
@@ -38,6 +49,6 @@ Alerts can be set up to send an alert when a certain condition has/hasn't been m
 [dd_dashboard]: images/DD_Dashboard.PNG
 [dd_integration1]: images/GCP_integration.PNG
 [dd_dashboard]: images/DD_Dashboard.PNG
-
+[dd_monitors]: images/DD_Monitoring.PNG
 
 [link1]:datadoghq.com
