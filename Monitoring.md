@@ -1,4 +1,3 @@
-# Introduction
 We are using [Datadog][link1] which is a third party hosted application. The reason we are using it is because there was we were able to get the pro level of service for free until the end of the year and figured it was worth a shot using it. It integrates with GCP and around 200 applications and services.
 
 >It's possible that other solutions could be played with which are more hands on like Zabbix, Prometheus, or others. But as a robust and easy to use base Datadog fits the bill.  
@@ -30,18 +29,24 @@ An agent can be installed onto each instance either through a simple bash comman
 
 
 ## Alerts
-Alerts can be set up to send an alert when a certain condition has/hasn't been met. We have it integrated into Slack. What triggers an alert is entirely up to the users.
-
+Alerts are sent to the groups Slack in the #alerts channel.
 ### Monitors
-Monitors are set up to trigger the alerts. There are many different options or setting that can be monitored. They range from simple host check to more complex things like forcasts and anomalies.
+Monitors are set up to trigger an alert. There are many different options or setting that can be monitored. They range from simple host check to more complex things like forecasts and anomalies.
 
+>Agent must be installed on the instances to get the most robust monitoring options
 
+To see a list of already configured monitors go to __Monitors > Manage Monitors__
+
+To create a new monitor go to __Monitors > New Monitor__ and you will be presented with the following screen.
 
 ![Monitor Types][dd_monitors]
-_The Monitor creation menu_
 
-There are many types of monitors you can set up. I will briefly describe what each one does
-### Setup
+
+We will walk through setting up a simple host check. Select Host from the list.
+
+
+[Monitor Documentation][link2]
+
 
 
 
@@ -52,3 +57,4 @@ There are many types of monitors you can set up. I will briefly describe what ea
 [dd_monitors]: images/DD_Monitoring.PNG
 
 [link1]:datadoghq.com
+[link2]: https://docs.datadoghq.com/monitors/monitor_types/

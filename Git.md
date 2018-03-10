@@ -1,4 +1,3 @@
-
 We use git for version control and GitHub to host our git repo. For this project
 git is what has our Vanilla CMS information as well as our terraform and ansible
 deployment files.
