@@ -1,3 +1,4 @@
+[Installation](#installation)
 We are using [Datadog][link1] which is a third party hosted application. The reason we are using it is because there was we were able to get the pro level of service for free until the end of the year and figured it was worth a shot using it. It integrates with GCP and around 200 applications and services.
 
 >It's possible that other solutions could be played with which are more hands on like Zabbix, Prometheus, or others. But as a robust and easy to use base Datadog fits the bill.  
@@ -41,9 +42,7 @@ To create a new monitor go to __Monitors > New Monitor__ and you will be present
 
 ![Monitor Types][dd_monitors]
 
-
 We will walk through setting up a simple host check. Select Host from the list.
-
 
 [Monitor Documentation][link2]
 
