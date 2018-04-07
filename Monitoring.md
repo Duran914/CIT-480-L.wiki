@@ -1,4 +1,4 @@
-### Contents
+# Contents
 * [GCP Integration](#GCP-Integration)
 * [Agent](#Agent)
   * [Installation](#installation)
@@ -31,7 +31,7 @@ An agent can be installed onto each instance either through a simple bash comman
   * Command line installation
   >Also available through __Integrations > Agents > CentOS/Redhat__
 
-    ```
+    ``` bash
     DD_API_KEY=1270ce598eb634ff80e4009f39821129 bash -c "$(curl -L https://raw.githubusercontent.com/DataDog/datadog-agent/master/cmd/agent/install_script.sh)"
     ```
 
