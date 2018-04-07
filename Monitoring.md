@@ -32,7 +32,7 @@ An agent can be installed onto each instance either through a simple bash comman
   >Also available through __Integrations > Agents > CentOS/Redhat__
 
     ``` bash
-    DD_API_KEY=1270ce598eb634ff80e4009f39821129 bash -c "$(curl -L https://raw.githubusercontent.com/DataDog/datadog-agent/master/cmd/agent/install_script.sh)"
+    DD_API_KEY=[API_KEY] bash -c "$(curl -L https://raw.githubusercontent.com/DataDog/datadog-agent/master/cmd/agent/install_script.sh)"
     ```
 
 
